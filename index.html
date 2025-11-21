@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Форма регистрации</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h2>Для регистрации необходимо указать персональные данные</h2>
+
+    <form id="regForm" onsubmit="CheckData(); return false;">
+        <label>Имя <span class="required">*</span></label>
+        <input type="text" id="uname">
+
+        <label>Организация</label>
+        <input type="text" id="org">
+
+        <label>Телефон</label>
+        <input type="text" id="phone">
+
+        <label>Адрес эл. почты <span class="required">*</span></label>
+        <input type="text" id="email">
+
+        <div class="buttons">
+            <button type="submit">Отправить</button>
+        </div>
+
+        <div class="note">*Поля обязательные для заполнения</div>
+    </form>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
